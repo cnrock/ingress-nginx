@@ -29,11 +29,11 @@ controller:
     image: ingress-nginx/controller
     ## for backwards compatibility consider setting the full image url via the repository value below
     ## use *either* current default registry/image or repository format or installing chart by providing the values.yaml will fail
-    ## Fork build (cnrock): use the nginx 1.30.7 image built from this repo instead of
+    ## Fork build (cnrock): use the nginx 1.30.9 image built from this repo instead of
     ## the upstream registry.k8s.io/ingress-nginx/controller:v1.15.1 (nginx 1.27.1).
     ## digest is intentionally empty: the fork image is referenced by tag only.
     repository: cnrock/ingress-nginx-controller
-    tag: "1.30.7"
+    tag: "1.30.9"
     digest: ""
     digestChroot: ""
     pullPolicy: IfNotPresent
