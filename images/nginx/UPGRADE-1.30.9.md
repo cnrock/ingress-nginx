@@ -1,7 +1,9 @@
 # NGINX 1.30.7 → 1.30.9 安全升级（cnrock fork）
 
-日期：2026-12-13。状态：本地分支 `nginx-1.30.9-security` 已备好代码改动，
-**未构建、未推送、未发布**，等确认后再走构建/发布流程。
+日期：2026-12-13。状态：**已构建并发布（2026-12-14）**——镜像
+`cnrock/ingress-nginx-base:1.30.9` 与 `cnrock/ingress-nginx-controller:1.30.9`
+（amd64）已推 Docker Hub，chart 4.15.1-cnrock.3 已发布到 Helm repo，
+分支已合并 fork main。
 
 ## 为什么升
 
